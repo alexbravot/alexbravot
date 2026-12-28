@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://alexbravot.github.io/automatizacion-procesos-farmacia-veterinaria/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-demo-oscuro.svg"><img src="assets/boton-demo-claro.svg" alt="Ver la demo" width="23%"></picture></a>
-  <a href="https://hark.com/site/23afb939-b0a9-4cd9-a3a9-ed96dc486ec1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-portafolio-oscuro.svg"><img src="assets/boton-portafolio-claro.svg" alt="Portafolio" width="23%"></picture></a>
   <a href="https://www.linkedin.com/in/alexander-bravo-3b9831364/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro.svg"><img src="assets/boton-linkedin-claro.svg" alt="LinkedIn" width="23%"></picture></a>
   <a href="mailto:alexbravot8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-correo-oscuro.svg"><img src="assets/boton-correo-claro.svg" alt="Correo" width="23%"></picture></a>
 </p>
