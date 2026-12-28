@@ -1,83 +1,38 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:6a11cb,100:00d4ff&height=190&section=header&text=Alexander%20Bravo&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=IT%20Support%20%26%20Cybersecurity%20Jr%20%7C%20Data%20Analyst%20(SQL%2C%20Power%20BI)&descAlignY=58&descSize=16&animation=fadeIn"/>
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=620&lines=Hola!+Soy+Alexander+%F0%9F%91%8B;Estudiante+de+Ingenier%C3%ADa+de+Software+%40+UCSUR;Soporte+TI+y+Ciberseguridad+Jr;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Aprendiendo+en+TryHackMe+%F0%9F%9B%A1%EF%B8%8F;Abierto+a+trabajo+remoto+%F0%9F%8C%8E" />
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-oscuro.svg"><img src="assets/banner-claro.svg" alt="Alexander Bravo, analista de datos y automatización con IA" width="100%"></picture>
 
 <p align="center">
-  <a href="https://hark.com/site/23afb939-b0a9-4cd9-a3a9-ed96dc486ec1"><img src="https://img.shields.io/badge/Portafolio-6a11cb?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://hark.com/site/23afb939-b0a9-4cd9-a3a9-ed96dc486ec1?lang=en"><img src="https://img.shields.io/badge/Portfolio%20(EN)-00d4ff?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
-  <a href="https://www.linkedin.com/in/alexander-bravo-3b9831364/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:alexbravot8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=alexbravot&style=for-the-badge&color=6a11cb&label=VISITAS"/>
+  <a href="https://alexbravot.github.io/automatizacion-procesos-farmacia-veterinaria/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-demo-oscuro.svg"><img src="assets/boton-demo-claro.svg" alt="Ver la demo" width="23%"></picture></a>
+  <a href="https://hark.com/site/23afb939-b0a9-4cd9-a3a9-ed96dc486ec1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-portafolio-oscuro.svg"><img src="assets/boton-portafolio-claro.svg" alt="Portafolio" width="23%"></picture></a>
+  <a href="https://www.linkedin.com/in/alexander-bravo-3b9831364/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-linkedin-oscuro.svg"><img src="assets/boton-linkedin-claro.svg" alt="LinkedIn" width="23%"></picture></a>
+  <a href="mailto:alexbravot8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boton-correo-oscuro.svg"><img src="assets/boton-correo-claro.svg" alt="Correo" width="23%"></picture></a>
 </p>
 
----
+Trabajo donde se juntan los datos y la operación. Tengo más de 5 años en operaciones y análisis de datos, y estudio **Ingeniería de Software** en la Universidad Científica del Sur, en Lima.
 
-## 🚀 Sobre mí
+Hoy construyo automatizaciones con agentes de IA para una farmacia veterinaria: preparan pedidos, avisan qué se va a agotar, comparan precios y cruzan la caja. **Los números los calculan los scripts, la IA revisa y redacta, y una persona aprueba.**
 
-- 🎓 Estudiante de **Ingeniería de Software** en la Universidad Científica del Sur
-- 💼 **5+ años** en operaciones y análisis de datos (SQL, Excel avanzado, Power BI)
-- 🛡️ Formándome en **ciberseguridad** con laboratorios prácticos en **TryHackMe**
-- 🔗 Participé en el equipo que integró un **ERP con WooCommerce** para sincronizar precios e inventario
-- 🧪 Participé en el **NTT DATA – IBM Quantum Hackathon 2026** (optimización con Qiskit)
-- 🌎 Voluntario en **NASA Space Apps Challenge** y **Techspira**
-- 🎯 Busco roles junior remotos en **soporte TI, ciberseguridad o análisis de datos**
+Busco un puesto junior en **análisis de datos o automatización con IA**, remoto o en Lima.
 
----
+## Proyectos
 
-## 🛠️ Tech Stack
+<a href="https://github.com/alexbravot/automatizacion-procesos-farmacia-veterinaria"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-automatizacion-oscuro.svg"><img src="assets/proyecto-automatizacion-claro.svg" alt="Automatización para una farmacia veterinaria. Pedidos, alertas de stock, precios, cruce de caja y calendario de redes. Demo en línea con datos inventados, inspirada en un sistema en uso." width="100%"></picture></a>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,php,supabase,linux,wordpress,html,css,git,github,vscode&perline=11" />
-</div>
-<p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white"/>
-</p>
+<a href="https://github.com/alexbravot/autonomous-vs-human-driving-safety"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-waymo-oscuro.svg"><img src="assets/proyecto-waymo-claro.svg" alt="Conducción autónoma vs. humana. Análisis de datos de seguridad: Waymo frente a conductores humanos, con pruebas automáticas e integración continua." width="100%"></picture></a>
 
----
+<a href="https://github.com/alexbravot/Predicci-n-de-Enfermedades-Card-acas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proyecto-corazon-oscuro.svg"><img src="assets/proyecto-corazon-claro.svg" alt="Predicción de enfermedades cardíacas. Comparación de modelos de clasificación: KNN y regresión logística." width="100%"></picture></a>
 
-## 📂 Proyectos destacados
+## Con qué trabajo
 
-| Proyecto | Qué hace | Stack |
-|---|---|---|
-| 🚗 [autonomous-vs-human-driving-safety](https://github.com/alexbravot/autonomous-vs-human-driving-safety) | Análisis de datos: seguridad de Waymo vs conductores humanos, con tests automatizados y CI/CD | Python · CI/CD |
-| ❤️ [Predicción de Enfermedades Cardíacas](https://github.com/alexbravot/Predicci-n-de-Enfermedades-Card-acas) | Comparación de modelos de clasificación (KNN, Regresión Logística) | Python · Jupyter · ML |
-| 🐾 Control Garuka *(privado)* | Sistema interno de recordatorios de recompra, pendientes y chat del equipo de Garuka Pet Pharma | JavaScript · Supabase |
-| 🛒 Integración ERP–WooCommerce *(privado, trabajo en equipo)* | Sincronización de precios e inventario entre el ERP y la tienda online | ERP · WooCommerce |
+| | |
+|---|---|
+| **Datos** | SQL · Python · Excel avanzado · Power BI · Jupyter |
+| **Automatización** | Claude Code · agentes de IA · tareas programadas |
+| **Web** | JavaScript · HTML y CSS · PHP · WordPress y WooCommerce · Supabase |
+| **Entorno** | Git y GitHub · Linux |
 
----
+## También
 
-## 📈 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexbravot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  <img src="https://streak-stats.demolab.com?user=alexbravot&theme=tokyonight&hide_border=true" height="165"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexbravot&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=alexbravot&theme=tokyo-night&hide_border=true&area=true" />
-</div>
-
----
-
-## 🏆 Trofeos
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alexbravot&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6a11cb,100:0f2027&height=110&section=footer"/>
-</div>
+- Participé en el equipo que integró un ERP con WooCommerce para sincronizar precios e inventario.
+- Participé en el **NTT DATA – IBM Quantum Hackathon 2026**, con optimización en Qiskit.
+- Voluntario en **NASA Space Apps Challenge** y **Techspira**.
+- Aprendo ciberseguridad con laboratorios de TryHackMe.
